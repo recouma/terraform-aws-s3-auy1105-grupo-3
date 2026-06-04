@@ -3,7 +3,7 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/).
 Versionado según [Semantic Versioning](https://semver.org/lang/es/).
 
-## [1.0.0] - 2025-XX-XX
+## [1.0.0] -2026-06-04
 
 ### Added
 - Recurso `aws_s3_bucket` con nombre configurable.
@@ -15,7 +15,7 @@ Versionado según [Semantic Versioning](https://semver.org/lang/es/).
 - Carpeta `examples/` con ejemplo funcional.
 - Documentación completa en `README.md`.
 
-## [0.1.0] - 2025-XX-XX
+## [0.1.0] - 2026-06-04
 
 ### Added
 - Estructura inicial del módulo (main.tf, variables.tf, outputs.tf, versions.tf).
